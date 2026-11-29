@@ -1,0 +1,176 @@
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula: Nombre: Apellido: Tel?fono: Correo: Tipos de entrenamiento:
+1. FUNCIONAL
+2. CROSSFIT
+3. BAILO_TERAPIA
+4. BOX
+Elija una opci?n: Socio registrado. Socios en el gimnasio: 1
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Planes disponibles:
+1. Plan ESTUDIANTIL - $20.00 mensual
+2. Plan NORMAL - $30.00 mensual
+Elija una opci?n: Meses (1 a 12): Fecha de inicio AAAA-MM-DD (Enter = hoy): Membres?a contratada. Precio final: $57.00 (vence el 2027-02-28)
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Saldo pendiente: $57.00
+Monto a pagar: M?todo (Efectivo/Tarjeta/Transferencia): Pago registrado: Comprobante #1 | $57.00 | Efectivo | 2026-11-29
+Nuevo saldo: $0.00
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Saldo pendiente: $0.00
+Monto a pagar: M?todo (Efectivo/Tarjeta/Transferencia): Error: El monto ($1.00) supera el saldo pendiente ($0.00).
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: Carlos Jaramillo - Entrenador
+Ana Torres - Entrenador
+Luis Perez - Socio
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Acceso PERMITIDO. ?Buen entrenamiento!
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Estado actual: VIGENTE
+Nuevo estado (VIGENTE/SUSPENDIDA/CANCELADA): Estado actualizado a SUSPENDIDA
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: C?dula del socio: Acceso DENEGADO: La membres?a de Luis Perez est? SUSPENDIDA.
+
+===== Gimnasio You vs You =====
+1. Registrar socio
+2. Registrar entrenador
+3. Contratar membres?a
+4. Registrar pago
+5. Registrar acceso al gimnasio
+6. Cambiar estado de membres?a
+7. Crear clase grupal
+8. Inscribir socio en clase grupal
+9. Listar socios
+10. Listar entrenadores
+11. Listar clases grupales
+12. Membres?as por vencer (3 d?as o menos)
+13. Ver ingresos totales
+14. Mostrar roles (polimorfismo)
+0. Salir
+Opci?n: Saliendo del sistema...
