@@ -1,0 +1,13 @@
+Carlos Jaramillo - Entrenador
+Ana Torres - Entrenador
+Luis P?rez - Socio
+OK: Colecci?n polim?rfica sincronizada
+OK: Ya existe un socio con la c?dula 1100000003.
+OK: Descuento de tres meses
+OK: Pago e ingresos correctos
+OK: El monto ($1.00) supera el saldo pendiente ($0.00).
+OK: Monto positivo y con m?ximo dos decimales requerido.
+OK: acceso permitido
+OK: Inscripci?n v?lida
+OK: acceso denegado: La membres?a de Luis P?rez est? SUSPENDIDA.
+Todas las pruebas finalizaron correctamente.
